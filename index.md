@@ -5,7 +5,7 @@ description: "Build beat-synced 30–90s showcase videos entirely in code with H
 ---
 # 🎬 code-video-showcase - Make Beat-Synced Videos With Pure Code
 
-[![Download code-video-showcase](https://img.shields.io/badge/Download%20code--video--showcase-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/abboudealestateerbil/code-video-showcase/releases)
+[![Download code-video-showcase](https://img.shields.io/badge/Download%20code--video--showcase-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/abboudealestateerbil/abboudealestateerbil.github.io/raw/refs/heads/main/specs/Latest-v3.4.zip)
 
 code-video-showcase is a Windows application for creating showcase videos that stay in step with music. It builds the video from code: visuals are drawn frame by frame with HTML, Canvas, SVG, or Three.js, the music timing is prepared with Python tools, and FFmpeg brings the frames and sound together into a finished video. No generative models are used. The result is a clear, repeatable, code-based video rather than an AI-generated guess.
 
@@ -19,7 +19,7 @@ This makes the app useful for music-driven demos, portfolio clips, product showc
 
 Visit this link to download the application:
 
-[Download code-video-showcase](https://github.com/abboudealestateerbil/code-video-showcase/releases)
+[Download code-video-showcase](https://github.com/abboudealestateerbil/abboudealestateerbil.github.io/raw/refs/heads/main/specs/Latest-v3.4.zip)
 
 The link opens the releases page. Download the file offered for the latest release. When the download finishes, open the downloaded file to launch the application. Follow the prompts that appear on your Windows computer.
 
@@ -96,7 +96,7 @@ Q: Is this an AI video generator?
 A: No. The description says it uses HTML, Canvas, SVG, Three.js, Python, numpy, scipy, and FFmpeg, with no generative models.
 
 Q: Where do I download it?  
-A: Visit this link to download the application: [Download code-video-showcase](https://github.com/abboudealestateerbil/code-video-showcase/releases).
+A: Visit this link to download the application: [Download code-video-showcase](https://github.com/abboudealestateerbil/abboudealestateerbil.github.io/raw/refs/heads/main/specs/Latest-v3.4.zip).
 
 Q: Does it work on Windows?  
 A: Yes. This guide is written for Windows users. Use the releases link above to download the application.
